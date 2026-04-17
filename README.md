@@ -88,13 +88,6 @@ npm install
 npm run dev
 ```
 
----
-
-## 🏗️ Build for Production
-
-```bash
-npm run build
-```
 
 
 If you like this project, please ⭐ the repository!
