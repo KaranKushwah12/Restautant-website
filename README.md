@@ -6,7 +6,7 @@ Foodi is a high-performance, responsive restaurant landing page built with **Rea
 
 ## 🌐 Live Demo
 
-🔗 https://your-live-link.com
+🔗 https://restautantwebpae.netlify.app/
 
 ---
 
